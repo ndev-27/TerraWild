@@ -1,6 +1,8 @@
 # TerraWild
 **Wildlife habitat and connectivity intelligence from open geospatial data**
 
+**[🌿 Try the live app](https://terrawild-3ksmapphk5uflkun3xmsgsc.streamlit.app/)**
+
 ![TerraWild habitat analysis](docs/images/02_fragmentation.png)
 
 ## Overview
